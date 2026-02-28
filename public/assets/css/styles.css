@@ -1,0 +1,36 @@
+/* public/assets/css/styles.css */
+
+@theme {
+    --color-brand-dark: #0a0a0a;
+    --color-brand-border: #1f1f1f;
+}
+
+@layer base {
+    /* Utilitário para esconder scrollbars mantendo funcionalidade */
+    .no-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+
+    .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+}
+
+@layer components {
+    /* Animação profissional para o sistema de Toasts */
+    @keyframes slideIn {
+        from {
+            transform: translateX(100%);
+            opacity: 0;
+        }
+        to {
+            transform: translateX(0);
+            opacity: 1;
+        }
+    }
+
+    .animate-toast {
+        animation: slideIn 0.3s ease-out forwards;
+    }
+}
